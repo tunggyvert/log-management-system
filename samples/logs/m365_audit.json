@@ -1,0 +1,74 @@
+[
+    {
+        "CreationTime": "2026-02-24T08:00:00",
+        "Operation": "UserLoginFailed",
+        "UserId": "user@company.com",
+        "ClientIP": "1.2.3.4"
+    },
+    {
+        "CreationTime": "2026-02-24T08:01:00",
+        "Operation": "UserLoginFailed",
+        "UserId": "user@company.com",
+        "ClientIP": "1.2.3.4"
+    },
+    {
+        "CreationTime": "2026-02-24T08:02:00",
+        "Operation": "UserLoginFailed",
+        "UserId": "user@company.com",
+        "ClientIP": "1.2.3.4"
+    },
+    {
+        "CreationTime": "2026-02-24T08:05:00",
+        "Operation": "UserLoggedIn",
+        "UserId": "admin@company.com",
+        "ClientIP": "192.168.1.10"
+    },
+    {
+        "CreationTime": "2026-02-24T08:10:00",
+        "Operation": "FileDownloaded",
+        "UserId": "admin@company.com",
+        "ClientIP": "192.168.1.10"
+    },
+    {
+        "CreationTime": "2026-02-24T08:15:00",
+        "Operation": "FileUploaded",
+        "UserId": "jane.smith@company.com",
+        "ClientIP": "192.168.1.150"
+    },
+    {
+        "CreationTime": "2026-02-24T08:20:00",
+        "Operation": "AddUserToRole",
+        "UserId": "admin@company.com",
+        "ClientIP": "192.168.1.10"
+    },
+    {
+        "CreationTime": "2026-02-24T08:25:00",
+        "Operation": "UserLoginFailed",
+        "UserId": "test.account@company.com",
+        "ClientIP": "203.0.113.50"
+    },
+    {
+        "CreationTime": "2026-02-24T08:30:00",
+        "Operation": "UserLoginFailed",
+        "UserId": "test.account@company.com",
+        "ClientIP": "203.0.113.50"
+    },
+    {
+        "CreationTime": "2026-02-24T08:35:00",
+        "Operation": "UpdateRole",
+        "UserId": "admin@company.com",
+        "ClientIP": "192.168.1.10"
+    },
+    {
+        "CreationTime": "2026-02-24T08:40:00",
+        "Operation": "FileDownloaded",
+        "UserId": "john.doe@company.com",
+        "ClientIP": "10.0.0.5"
+    },
+    {
+        "CreationTime": "2026-02-24T08:45:00",
+        "Operation": "UserLoggedIn",
+        "UserId": "jane.smith@company.com",
+        "ClientIP": "172.16.0.10"
+    }
+]

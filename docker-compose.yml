@@ -1,0 +1,69 @@
+version: '3.8'
+services:
+  postgres:
+    image: postgres:15
+    container_name: log-management-db
+    environment:
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: admin123
+      POSTGRES_DB: log-management
+    ports:
+      - "5433:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./database/init.sql:/docker-entrypoint-initdb.d/init.sql
+    networks:
+      - log-net
+    healthcheck:
+      test: [ "CMD-SHELL", "pg_isready -U admin -d log-management" ]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  ingest:
+    build: ./ingests
+    container_name: log-management-ingest
+    ports:
+      - "514:5140/udp"
+      - "514:5140/tcp"
+      - "8081:8081"
+    environment:
+      DB_URL: postgres://admin:admin123@postgres:5432/log-management?sslmode=disable
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - log-net
+
+  backend:
+    build: ./backend
+    container_name: log-management-backend
+    ports:
+      - "8080:8080"
+    environment:
+      DB_URL: postgres://admin:admin123@postgres:5432/log-management?sslmode=disable
+      JWT_SECRET: ${JWT_SECRET:-super-secret-jwt-key-change-me}
+    depends_on:
+      postgres:
+        condition: service_healthy
+    networks:
+      - log-net
+
+  frontend:
+    build: ./frontend
+    container_name: log-management-frontend
+    ports:
+      - "80:80"
+    environment:
+      VITE_API_URL: http://localhost:8080
+    depends_on:
+      - backend
+    networks:
+      - log-net
+networks:
+  log-net:
+    driver: bridge
+volumes:
+  postgres_data:
+
+

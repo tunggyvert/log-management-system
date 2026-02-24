@@ -1,0 +1,131 @@
+[
+    {
+        "eventTime": "2026-02-24T08:10:00Z",
+        "eventName": "ConsoleLogin",
+        "sourceIPAddress": "203.0.113.50",
+        "userIdentity": {
+            "type": "IAMUser",
+            "userName": "dev-user"
+        },
+        "awsRegion": "ap-southeast-1",
+        "recipientAccountId": "123456789012",
+        "responseElements": {
+            "ConsoleLogin": "Failure"
+        }
+    },
+    {
+        "eventTime": "2026-02-24T08:12:00Z",
+        "eventName": "CreateAccessKey",
+        "sourceIPAddress": "1.2.3.4",
+        "userIdentity": {
+            "type": "IAMUser",
+            "userName": "admin"
+        },
+        "awsRegion": "us-east-1",
+        "recipientAccountId": "123456789012",
+        "responseElements": {
+            "accessKey": {
+                "accessKeyId": "AKIA...EXAMPLE"
+            }
+        }
+    },
+    {
+        "eventTime": "2026-02-24T08:15:00Z",
+        "eventName": "RunInstances",
+        "sourceIPAddress": "10.0.0.5",
+        "userIdentity": {
+            "type": "IAMUser",
+            "userName": "devops"
+        },
+        "awsRegion": "ap-southeast-1",
+        "recipientAccountId": "123456789012",
+        "responseElements": null
+    },
+    {
+        "eventTime": "2026-02-24T08:20:00Z",
+        "eventName": "StopInstances",
+        "sourceIPAddress": "10.0.0.5",
+        "userIdentity": {
+            "type": "IAMUser",
+            "userName": "devops"
+        },
+        "awsRegion": "ap-southeast-1",
+        "recipientAccountId": "123456789012",
+        "responseElements": null
+    },
+    {
+        "eventTime": "2026-02-24T08:25:00Z",
+        "eventName": "DeleteBucket",
+        "sourceIPAddress": "203.0.113.100",
+        "userIdentity": {
+            "type": "IAMUser",
+            "userName": "unknown-user"
+        },
+        "awsRegion": "us-west-2",
+        "recipientAccountId": "123456789012",
+        "responseElements": null
+    },
+    {
+        "eventTime": "2026-02-24T08:30:00Z",
+        "eventName": "PutBucketPolicy",
+        "sourceIPAddress": "1.2.3.4",
+        "userIdentity": {
+            "type": "IAMUser",
+            "userName": "admin"
+        },
+        "awsRegion": "us-east-1",
+        "recipientAccountId": "123456789012",
+        "responseElements": null
+    },
+    {
+        "eventTime": "2026-02-24T08:35:00Z",
+        "eventName": "DescribeInstances",
+        "sourceIPAddress": "10.0.0.5",
+        "userIdentity": {
+            "type": "IAMUser",
+            "userName": "devops"
+        },
+        "awsRegion": "ap-southeast-1",
+        "recipientAccountId": "123456789012",
+        "responseElements": null
+    },
+    {
+        "eventTime": "2026-02-24T08:40:00Z",
+        "eventName": "AssumeRole",
+        "sourceIPAddress": "10.0.0.20",
+        "userIdentity": {
+            "type": "IAMUser",
+            "userName": "lambda-role"
+        },
+        "awsRegion": "us-east-1",
+        "recipientAccountId": "123456789012",
+        "errorCode": "AccessDenied",
+        "errorMessage": "User: arn:aws:iam::123456789012:user/lambda-role is not authorized"
+    },
+    {
+        "eventTime": "2026-02-24T08:45:00Z",
+        "eventName": "ConsoleLogin",
+        "sourceIPAddress": "45.33.32.156",
+        "userIdentity": {
+            "type": "IAMUser",
+            "userName": "temp.contractor"
+        },
+        "awsRegion": "eu-west-1",
+        "recipientAccountId": "987654321098",
+        "responseElements": {
+            "ConsoleLogin": "Success"
+        }
+    },
+    {
+        "eventTime": "2026-02-24T08:50:00Z",
+        "eventName": "DeleteUser",
+        "sourceIPAddress": "1.2.3.4",
+        "userIdentity": {
+            "type": "IAMUser",
+            "userName": "admin"
+        },
+        "awsRegion": "us-east-1",
+        "recipientAccountId": "123456789012",
+        "responseElements": null
+    }
+]

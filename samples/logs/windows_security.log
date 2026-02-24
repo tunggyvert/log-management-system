@@ -1,0 +1,20 @@
+EventID=4625 Hostname=WIN-SRV01 User=administrator SrcIP=10.0.0.5 Status=0xC000006D SubStatus=0xC0000064
+EventID=4625 Hostname=WIN-SRV01 User=administrator SrcIP=10.0.0.5 Status=0xC000006D SubStatus=0xC000006A
+EventID=4625 Hostname=WIN-SRV01 User=admin SrcIP=10.0.0.5 Status=0xC000006D SubStatus=0xC0000064
+EventID=4624 Hostname=WIN-SRV01 User=john.doe SrcIP=192.168.1.100 Status=0x0 SubStatus=0x0
+EventID=4625 Hostname=WIN-DC01 User=svc_backup SrcIP=172.16.0.10 Status=0xC000006D SubStatus=0xC000006A
+EventID=4624 Hostname=WIN-DC01 User=jane.smith SrcIP=192.168.1.150 Status=0x0 SubStatus=0x0
+EventID=4720 Hostname=WIN-DC01 User=new.employee SrcIP=192.168.1.150
+EventID=4625 Hostname=WIN-SRV02 User=sa SrcIP=10.0.0.99 Status=0xC000006D SubStatus=0xC0000064
+EventID=4625 Hostname=WIN-SRV02 User=root SrcIP=10.0.0.99 Status=0xC000006D SubStatus=0xC0000064
+EventID=4625 Hostname=WIN-SRV02 User=test SrcIP=10.0.0.99 Status=0xC000006D SubStatus=0xC0000064
+EventID=4624 Hostname=WIN-SRV02 User=db_admin SrcIP=192.168.2.50 Status=0x0 SubStatus=0x0
+EventID=4726 Hostname=WIN-DC01 User=temp.contractor SrcIP=192.168.1.150
+EventID=4625 Hostname=WIN-SRV01 User=administrator SrcIP=203.0.113.50 Status=0xC000006D SubStatus=0xC000006A
+EventID=4625 Hostname=WIN-SRV01 User=administrator SrcIP=203.0.113.50 Status=0xC000006D SubStatus=0xC000006A
+EventID=4625 Hostname=WIN-SRV01 User=administrator SrcIP=203.0.113.50 Status=0xC000006D SubStatus=0xC000006A
+EventID=4624 Hostname=WIN-SRV01 User=sysadmin SrcIP=192.168.1.10 Status=0x0 SubStatus=0x0
+EventID=1102 Hostname=WIN-SRV02 User=unknown SrcIP=10.0.0.99
+EventID=4625 Hostname=WIN-DC01 User=admin SrcIP=45.33.32.156 Status=0xC000006D SubStatus=0xC0000064
+EventID=4624 Hostname=WIN-DC01 User=backup.operator SrcIP=10.10.10.5 Status=0x0 SubStatus=0x0
+EventID=4634 Hostname=WIN-SRV01 User=john.doe SrcIP=192.168.1.100

@@ -1,0 +1,72 @@
+[
+    {
+        "timestamp": "2026-02-24T08:00:00Z",
+        "DetectName": "Malware/Generic",
+        "SeverityName": "High",
+        "ComputerName": "PC-SALES-01",
+        "UserName": "john.doe"
+    },
+    {
+        "timestamp": "2026-02-24T08:05:00Z",
+        "DetectName": "Exploit/CVE-2024-1234",
+        "SeverityName": "Critical",
+        "ComputerName": "SRV-WEB-01",
+        "UserName": "www-data"
+    },
+    {
+        "timestamp": "2026-02-24T08:10:00Z",
+        "DetectName": "Phishing/Email",
+        "SeverityName": "Medium",
+        "ComputerName": "PC-HR-03",
+        "UserName": "jane.smith"
+    },
+    {
+        "timestamp": "2026-02-24T08:15:00Z",
+        "DetectName": "PUP/Adware",
+        "SeverityName": "Low",
+        "ComputerName": "PC-DEV-02",
+        "UserName": "dev.intern"
+    },
+    {
+        "timestamp": "2026-02-24T08:20:00Z",
+        "DetectName": "Ransomware/LockBit",
+        "SeverityName": "Critical",
+        "ComputerName": "SRV-FILE-01",
+        "UserName": "svc_backup"
+    },
+    {
+        "timestamp": "2026-02-24T08:25:00Z",
+        "DetectName": "Trojan/RemoteAccess",
+        "SeverityName": "High",
+        "ComputerName": "PC-ACCT-04",
+        "UserName": "accountant1"
+    },
+    {
+        "timestamp": "2026-02-24T08:30:00Z",
+        "DetectName": "Suspicious/Script",
+        "SeverityName": "Medium",
+        "ComputerName": "PC-DEV-01",
+        "UserName": "senior.dev"
+    },
+    {
+        "timestamp": "2026-02-24T08:35:00Z",
+        "DetectName": "Malware/Dropper",
+        "SeverityName": "High",
+        "ComputerName": "SRV-DB-01",
+        "UserName": "db_admin"
+    },
+    {
+        "timestamp": "2026-02-24T08:40:00Z",
+        "DetectName": "BrowserExploit/Drive-by",
+        "SeverityName": "Medium",
+        "ComputerName": "PC-MKT-02",
+        "UserName": "marketing1"
+    },
+    {
+        "timestamp": "2026-02-24T08:45:00Z",
+        "DetectName": "InfoStealer/Credentials",
+        "SeverityName": "Critical",
+        "ComputerName": "PC-EXEC-01",
+        "UserName": "cfo"
+    }
+]

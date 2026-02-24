@@ -1,0 +1,33 @@
+.env
+.env.*
+!.env.example
+
+# Docker Data
+postgres_data/
+
+# OS/IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Build artifacts and dependencies are handled in subdirectories
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Backend / Ingests (Go)
+backend/log-backend
+backend/backend
+ingests/ingests
+*.exe
+*.out
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+*.prof
+
+# Project Documentation & Resources
+requirement.md
+checklist.md
